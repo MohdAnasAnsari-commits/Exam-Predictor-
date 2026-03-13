@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Analysis Result</title>
+<link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<div class="main-container">
+
+<div class="header">
+<h1>📊 AI Exam Analysis</h1>
+<p>Your predicted important topics and study plan</p>
+</div>
+
+
+<!-- Topic Importance -->
+
+<div class="upload-card">
+
+<h2>📊 Topic Importance</h2>
+
+<ul>
+{% for topic, value in importance.items() %}
+<li><b>{{topic}}</b> — {{value}}%</li>
+{% endfor %}
+</ul>
+
+</div>
+
+
+<!-- Questions -->
+
+<div class="upload-card">
+
+<h2>❓ Most Probable Questions</h2>
+
+<ol>
+{% for q in questions %}
+<li>{{q}}</li>
+{% endfor %}
+</ol>
+
+</div>
+
+
+<!-- Study Plan -->
+
+<div class="upload-card">
+
+<h2>📅 Recommended Study Plan</h2>
+
+<ul>
+{% for p in plan %}
+<li>{{p}}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+
+<!-- Notes Summary -->
+
+<div class="upload-card">
+
+<h2>📝 Notes Summary</h2>
+
+<div class="summary-box">
+{{summary}}
+</div>
+
+</div>
+
+
+<div class="submit-section">
+
+<a href="/" class="analyze-btn">⬅ Analyze More Files</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

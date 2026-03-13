@@ -1,0 +1,154 @@
+/* Reset */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* Background */
+
+body{
+height:100vh;
+background: linear-gradient(135deg,#1d2671,#c33764);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+}
+
+
+/* Main Container */
+
+.main-container{
+width:90%;
+max-width:1000px;
+background:rgba(255,255,255,0.08);
+padding:40px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+
+
+/* Header */
+
+.header{
+text-align:center;
+margin-bottom:40px;
+}
+
+.header h1{
+font-size:38px;
+margin-bottom:10px;
+}
+
+.header p{
+font-size:16px;
+opacity:0.9;
+}
+
+
+/* Upload Section */
+
+.upload-section{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-bottom:35px;
+}
+
+
+/* Upload Cards */
+
+.upload-card{
+background:rgba(255,255,255,0.12);
+padding:25px;
+border-radius:12px;
+text-align:center;
+transition:0.3s;
+border:1px solid rgba(255,255,255,0.2);
+}
+
+.upload-card:hover{
+transform:translateY(-5px);
+background:rgba(255,255,255,0.18);
+}
+
+
+.upload-card h2{
+margin-bottom:8px;
+font-size:20px;
+}
+
+.upload-card p{
+font-size:14px;
+margin-bottom:15px;
+opacity:0.8;
+}
+
+
+/* File Input */
+
+input[type="file"]{
+width:100%;
+padding:8px;
+background:white;
+border-radius:6px;
+border:none;
+color:black;
+}
+
+
+/* Submit Section */
+
+.submit-section{
+text-align:center;
+}
+
+
+/* Button */
+
+.analyze-btn{
+background:#00e5ff;
+border:none;
+padding:14px 40px;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+font-weight:bold;
+color:black;
+}
+
+.analyze-btn:hover{
+background:#00bcd4;
+transform:scale(1.05);
+}
+
+.main-container{
+width:90%;
+max-width:1000px;
+background:rgba(255,255,255,0.08);
+padding:40px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+
+/* ADD THIS */
+margin-top:60px;
+}
+
+body{
+min-height:100vh;
+background: linear-gradient(135deg,#1d2671,#c33764);
+display:flex;
+align-items:flex-start;
+justify-content:center;
+color:white;
+
+/* ADD THIS */
+padding-top:50px;
+}
